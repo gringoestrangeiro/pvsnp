@@ -68,11 +68,9 @@ On top of that, `PCHajosBudget.builtM1_refuted`/`builtM1_answer` is already prov
 graph built from K4 by joins and merges with **at most one** such costly episode anywhere in
 its construction, **degree 4 refutes it, unconditionally, right now.**
 
-This is not yet a universal fixed-degree-4 result — a graph needing a *second* separate costly
-episode isn't covered by this theorem (the source says so explicitly). But it is a real, proven,
-fixed-degree-4 result for a genuine, if restricted, class of graphs, and it sharpens the open
-question from "does every single fold cost a degree" to "is the number of costly episodes
-bounded across every graph" — a different, better-posed question than before.
+This is not yet a universal 'multiple-degree' result — a graph needing a *second* separate degree
+check isn't covered yet... it is a real, proven,
+fixed-degree-4 result for a genuine class of graphs.
 
 — Confirmed by Claude 5
 
