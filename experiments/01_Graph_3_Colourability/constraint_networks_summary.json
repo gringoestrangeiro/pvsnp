@@ -1,0 +1,130 @@
+{
+  "prior_unique": 1994,
+  "new_graphs": 145,
+  "families": {
+    "nae_sat_gadgets": {
+      "tested": 9,
+      "unsat": 4,
+      "refuted": 4,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "odd_cycle_network": {
+      "tested": 25,
+      "unsat": 20,
+      "refuted": 20,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "mobius_ladder_chords": {
+      "tested": 25,
+      "unsat": 20,
+      "refuted": 20,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "mixed_degree_configuration": {
+      "tested": 25,
+      "unsat": 20,
+      "refuted": 20,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "triangle_overlap_network": {
+      "tested": 25,
+      "unsat": 20,
+      "refuted": 20,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "lexicographic_product_induced": {
+      "tested": 6,
+      "unsat": 1,
+      "refuted": 1,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "random_graph_contraction": {
+      "tested": 25,
+      "unsat": 20,
+      "refuted": 20,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    },
+    "complement_of_interval": {
+      "tested": 5,
+      "unsat": 0,
+      "refuted": 0,
+      "sat": 5,
+      "false_refutations": 0,
+      "undecided_unsat": 0
+    }
+  },
+  "generation": {
+    "nae_sat_gadgets": {
+      "attempted": 750,
+      "SAT": 5,
+      "UNSAT": 4,
+      "K4_excluded": 22
+    },
+    "odd_cycle_network": {
+      "attempted": 77,
+      "K4_excluded": 38,
+      "UNSAT": 20,
+      "SAT": 5
+    },
+    "mobius_ladder_chords": {
+      "attempted": 162,
+      "UNSAT": 20,
+      "SAT": 5,
+      "K4_excluded": 56
+    },
+    "mixed_degree_configuration": {
+      "attempted": 54,
+      "UNSAT": 20,
+      "K4_excluded": 20,
+      "SAT": 5
+    },
+    "triangle_overlap_network": {
+      "attempted": 374,
+      "K4_excluded": 345,
+      "UNSAT": 20,
+      "SAT": 5
+    },
+    "lexicographic_product_induced": {
+      "attempted": 750,
+      "K4_excluded": 477,
+      "SAT": 5,
+      "UNSAT": 1
+    },
+    "random_graph_contraction": {
+      "attempted": 442,
+      "SAT": 5,
+      "K4_excluded": 171,
+      "UNSAT": 20
+    },
+    "complement_of_interval": {
+      "attempted": 750,
+      "SAT": 5,
+      "K4_excluded": 114
+    }
+  },
+  "refuted": 105,
+  "unsat": 105,
+  "sat": 40,
+  "false_refutations": 0,
+  "multiplications": 812692,
+  "median_refutation_s": 0.0535310989998834,
+  "max_n": 16,
+  "wall_s": 8.466862629000389,
+  "degree": 4,
+  "solver_sha256": "db164cda29360a58381112a98353a88eaae1f02ec53b05ba94e6452674a7834b",
+  "all_undecided_verified_closed": true
+}

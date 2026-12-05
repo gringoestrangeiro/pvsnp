@@ -1,0 +1,1584 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 1.0746436860008544,
+  "results": [
+    {
+      "kind": "sparse_zero",
+      "F": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.010268852000081097,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_zero",
+      "F": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 1,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 118,
+      "seconds": 0.004791628999555542,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_zero",
+      "F": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.1349079339997843,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_zero",
+      "F": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 1,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 711,
+      "seconds": 0.0957349370000884,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_zero",
+      "F": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.009174199999506527,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_zero",
+      "F": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 3,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 87,
+      "seconds": 0.004565146999993885,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_zero",
+      "F": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.10917848900044191,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_zero",
+      "F": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 2,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 495,
+      "seconds": 0.03133309999975609,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_unit",
+      "F": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.012996827000279154,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_unit",
+      "F": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 2,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 1232,
+      "seconds": 0.012941414000124496,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_unit",
+      "F": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 0,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.10487226199984434,
+      "backtracks": 0
+    },
+    {
+      "kind": "sparse_unit",
+      "F": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 2,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 9182,
+      "seconds": 0.060256544000367285,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_unit",
+      "F": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.009043494000252394,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_unit",
+      "F": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 2,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 1177,
+      "seconds": 0.006829121999544441,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_unit",
+      "F": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 1,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.1035587199994552,
+      "backtracks": 0
+    },
+    {
+      "kind": "dense_unit",
+      "F": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 4,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 9195,
+      "seconds": 0.06308659299975261,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_zero",
+      "F": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.009794515999601572,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_zero",
+      "F": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 6,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 90,
+      "seconds": 0.004408851000334835,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_zero",
+      "F": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 0,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.08299984499990387,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_zero",
+      "F": [
+        [
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 0,
+      "optimum": 9,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 268,
+      "seconds": 0.04239828200024931,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_unit",
+      "F": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 0,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 12,
+      "closure_calls": 13,
+      "multiplications": 1890,
+      "seconds": 0.008725292999770318,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_unit",
+      "F": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 3,
+      "variables": 9,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 158,
+      "seconds": 0.004934924999361101,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_unit",
+      "F": [
+        [
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 0,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 15232,
+      "seconds": 0.091678869000134,
+      "backtracks": 0
+    },
+    {
+      "kind": "weighted_unit",
+      "F": [
+        [
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          0
+        ]
+      ],
+      "K": 1,
+      "optimum": 15,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 264,
+      "seconds": 0.03325239500009047,
+      "backtracks": 0
+    }
+  ]
+}

@@ -1,0 +1,1260 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 1.2193320589994983,
+  "results": [
+    {
+      "kind": "crossed_long",
+      "jobs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "horizon": 7,
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 21,
+      "closure_calls": 22,
+      "multiplications": 12000,
+      "seconds": 0.08355518099961046,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_long",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      ],
+      "horizon": 7,
+      "variables": 12,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 155,
+      "seconds": 0.011571160000130476,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_long",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "horizon": 7,
+      "variables": 9,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 15,
+      "closure_calls": 16,
+      "multiplications": 1890,
+      "seconds": 0.0092240590001893,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_long",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 6,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 41,
+      "seconds": 0.0010639159991114866,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_reentrant",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 14,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.05158353699971485,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_reentrant",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 12,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 180,
+      "seconds": 0.011136765000628657,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_reentrant",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 13,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 7098,
+      "seconds": 0.08016563599994697,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_reentrant",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 12,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 180,
+      "seconds": 0.01125602499996603,
+      "backtracks": 0
+    },
+    {
+      "kind": "shared_first",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 21,
+      "closure_calls": 22,
+      "multiplications": 15232,
+      "seconds": 0.09007686999939324,
+      "backtracks": 0
+    },
+    {
+      "kind": "shared_first",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "horizon": 4,
+      "variables": 8,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 69,
+      "seconds": 0.002672583000276063,
+      "backtracks": 0
+    },
+    {
+      "kind": "shared_first",
+      "jobs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 18,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 23,
+      "closure_calls": 24,
+      "multiplications": 23598,
+      "seconds": 0.1728453180003271,
+      "backtracks": 0
+    },
+    {
+      "kind": "shared_first",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 10,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 104,
+      "seconds": 0.005818018000354641,
+      "backtracks": 0
+    },
+    {
+      "kind": "four_machine",
+      "jobs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "horizon": 8,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 15232,
+      "seconds": 0.09598863700011862,
+      "backtracks": 0
+    },
+    {
+      "kind": "four_machine",
+      "jobs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "horizon": 8,
+      "variables": 8,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 69,
+      "seconds": 0.0027693880001606885,
+      "backtracks": 0
+    },
+    {
+      "kind": "four_machine",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "horizon": 7,
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 15232,
+      "seconds": 0.09993828699953156,
+      "backtracks": 0
+    },
+    {
+      "kind": "four_machine",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "horizon": 8,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 266,
+      "seconds": 0.03204651099986222,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_job_chain",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 18,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 23598,
+      "seconds": 0.16983478600013768,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_job_chain",
+      "jobs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "horizon": 6,
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 494,
+      "seconds": 0.0328587880003397,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_job_chain",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 12,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 5304,
+      "seconds": 0.02820808999967994,
+      "backtracks": 0
+    },
+    {
+      "kind": "three_job_chain",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "horizon": 4,
+      "variables": 10,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 149,
+      "seconds": 0.006239885000468348,
+      "backtracks": 0
+    },
+    {
+      "kind": "single_machine_mix",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "horizon": 7,
+      "variables": 17,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 19074,
+      "seconds": 0.10063952399923437,
+      "backtracks": 0
+    },
+    {
+      "kind": "single_machine_mix",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 4,
+      "variables": 10,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 1368,
+      "seconds": 0.008533345000614645,
+      "backtracks": 0
+    },
+    {
+      "kind": "single_machine_mix",
+      "jobs": [
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 14,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 17,
+      "closure_calls": 18,
+      "multiplications": 9310,
+      "seconds": 0.04824581299999409,
+      "backtracks": 0
+    },
+    {
+      "kind": "single_machine_mix",
+      "jobs": [
+        [
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "horizon": 5,
+      "variables": 11,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 127,
+      "seconds": 0.008612794999862672,
+      "backtracks": 0
+    }
+  ]
+}

@@ -1,0 +1,2106 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 1.4698326239999915,
+  "results": [
+    {
+      "kind": "parity_and_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          3,
+          0
+        ],
+        [
+          "XOR",
+          4,
+          1
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          5,
+          2
+        ],
+        [
+          "AND",
+          6,
+          2
+        ],
+        [
+          "OR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          10
+        ],
+        [
+          "AND",
+          11,
+          0
+        ],
+        [
+          "XOR",
+          12,
+          4
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 23,
+      "closure_calls": 24,
+      "multiplications": 9310,
+      "seconds": 0.11491823200003637,
+      "backtracks": 0
+    },
+    {
+      "kind": "parity_and_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          4,
+          0
+        ],
+        [
+          "XOR",
+          1,
+          2
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          5,
+          3
+        ],
+        [
+          "AND",
+          6,
+          3
+        ],
+        [
+          "OR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          10
+        ],
+        [
+          "AND",
+          11,
+          0
+        ],
+        [
+          "XOR",
+          12,
+          1
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 329,
+      "seconds": 0.02089600500016786,
+      "backtracks": 0
+    },
+    {
+      "kind": "parity_and_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          3,
+          4
+        ],
+        [
+          "XOR",
+          1,
+          0
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          5,
+          2
+        ],
+        [
+          "AND",
+          6,
+          2
+        ],
+        [
+          "OR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          10
+        ],
+        [
+          "AND",
+          11,
+          4
+        ],
+        [
+          "XOR",
+          12,
+          1
+        ]
+      ],
+      "targets": [
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 17,
+      "closure_calls": 18,
+      "multiplications": 9310,
+      "seconds": 0.10354944300001989,
+      "backtracks": 0
+    },
+    {
+      "kind": "parity_and_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          2,
+          4
+        ],
+        [
+          "XOR",
+          3,
+          0
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          5,
+          1
+        ],
+        [
+          "AND",
+          6,
+          1
+        ],
+        [
+          "OR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          10
+        ],
+        [
+          "AND",
+          11,
+          4
+        ],
+        [
+          "XOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 329,
+      "seconds": 0.07259259800002837,
+      "backtracks": 0
+    },
+    {
+      "kind": "nor_cascade",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NOR",
+          1,
+          3
+        ],
+        [
+          "NOR",
+          3,
+          2
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "NOR",
+          7,
+          0
+        ],
+        [
+          "NOR",
+          6,
+          4
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "NOR",
+          10,
+          1
+        ],
+        [
+          "NOR",
+          11,
+          5
+        ],
+        [
+          "NOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 9310,
+      "seconds": 0.09197114800008421,
+      "backtracks": 0
+    },
+    {
+      "kind": "nor_cascade",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NOR",
+          2,
+          0
+        ],
+        [
+          "NOR",
+          0,
+          3
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "NOR",
+          7,
+          1
+        ],
+        [
+          "NOR",
+          6,
+          4
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "NOR",
+          10,
+          2
+        ],
+        [
+          "NOR",
+          11,
+          5
+        ],
+        [
+          "NOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 349,
+      "seconds": 0.021980415000143694,
+      "backtracks": 0
+    },
+    {
+      "kind": "nor_cascade",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NOR",
+          4,
+          2
+        ],
+        [
+          "NOR",
+          2,
+          3
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "NOR",
+          7,
+          1
+        ],
+        [
+          "NOR",
+          6,
+          0
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "NOR",
+          10,
+          4
+        ],
+        [
+          "NOR",
+          11,
+          5
+        ],
+        [
+          "NOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 9310,
+      "seconds": 0.08662143899982766,
+      "backtracks": 0
+    },
+    {
+      "kind": "nor_cascade",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NOR",
+          2,
+          4
+        ],
+        [
+          "NOR",
+          4,
+          3
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "NOR",
+          7,
+          1
+        ],
+        [
+          "NOR",
+          6,
+          0
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "NOR",
+          10,
+          2
+        ],
+        [
+          "NOR",
+          11,
+          5
+        ],
+        [
+          "NOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 329,
+      "seconds": 0.022471926999969583,
+      "backtracks": 0
+    },
+    {
+      "kind": "xnor_equality_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          3,
+          1
+        ],
+        [
+          "XNOR",
+          1,
+          0
+        ],
+        [
+          "XNOR",
+          0,
+          2
+        ],
+        [
+          "XNOR",
+          2,
+          4
+        ],
+        [
+          "AND",
+          5,
+          7
+        ],
+        [
+          "AND",
+          6,
+          8
+        ],
+        [
+          "XOR",
+          9,
+          10
+        ],
+        [
+          "XNOR",
+          5,
+          8
+        ],
+        [
+          "OR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.10859984100011388,
+      "backtracks": 0
+    },
+    {
+      "kind": "xnor_equality_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          4,
+          1
+        ],
+        [
+          "XNOR",
+          1,
+          0
+        ],
+        [
+          "XNOR",
+          0,
+          2
+        ],
+        [
+          "XNOR",
+          2,
+          3
+        ],
+        [
+          "AND",
+          5,
+          7
+        ],
+        [
+          "AND",
+          6,
+          8
+        ],
+        [
+          "XOR",
+          9,
+          10
+        ],
+        [
+          "XNOR",
+          5,
+          8
+        ],
+        [
+          "OR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 329,
+      "seconds": 0.019861569000113377,
+      "backtracks": 0
+    },
+    {
+      "kind": "xnor_equality_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          2,
+          0
+        ],
+        [
+          "XNOR",
+          0,
+          1
+        ],
+        [
+          "XNOR",
+          1,
+          3
+        ],
+        [
+          "XNOR",
+          3,
+          4
+        ],
+        [
+          "AND",
+          5,
+          7
+        ],
+        [
+          "AND",
+          6,
+          8
+        ],
+        [
+          "XOR",
+          9,
+          10
+        ],
+        [
+          "XNOR",
+          5,
+          8
+        ],
+        [
+          "OR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.11110643200004233,
+      "backtracks": 0
+    },
+    {
+      "kind": "xnor_equality_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          3,
+          2
+        ],
+        [
+          "XNOR",
+          2,
+          4
+        ],
+        [
+          "XNOR",
+          4,
+          0
+        ],
+        [
+          "XNOR",
+          0,
+          1
+        ],
+        [
+          "AND",
+          5,
+          7
+        ],
+        [
+          "AND",
+          6,
+          8
+        ],
+        [
+          "XOR",
+          9,
+          10
+        ],
+        [
+          "XNOR",
+          5,
+          8
+        ],
+        [
+          "OR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 376,
+      "seconds": 0.021010182000054556,
+      "backtracks": 0
+    },
+    {
+      "kind": "mixed_reconvergence",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          2
+        ],
+        [
+          "XOR",
+          3,
+          4
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          0
+        ],
+        [
+          "OR",
+          7,
+          1
+        ],
+        [
+          "NAND",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          6
+        ],
+        [
+          "XNOR",
+          11,
+          5
+        ],
+        [
+          "AND",
+          12,
+          8
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.09872218100008467,
+      "backtracks": 0
+    },
+    {
+      "kind": "mixed_reconvergence",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          4,
+          3
+        ],
+        [
+          "XOR",
+          4,
+          0
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          1
+        ],
+        [
+          "OR",
+          7,
+          2
+        ],
+        [
+          "NAND",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          6
+        ],
+        [
+          "XNOR",
+          11,
+          5
+        ],
+        [
+          "AND",
+          12,
+          8
+        ]
+      ],
+      "targets": [
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 335,
+      "seconds": 0.020391418000144768,
+      "backtracks": 0
+    },
+    {
+      "kind": "mixed_reconvergence",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          4,
+          3
+        ],
+        [
+          "XOR",
+          4,
+          0
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          1
+        ],
+        [
+          "OR",
+          7,
+          2
+        ],
+        [
+          "NAND",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          6
+        ],
+        [
+          "XNOR",
+          11,
+          5
+        ],
+        [
+          "AND",
+          12,
+          8
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.1014732759999788,
+      "backtracks": 0
+    },
+    {
+      "kind": "mixed_reconvergence",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          2
+        ],
+        [
+          "XOR",
+          3,
+          4
+        ],
+        [
+          "NOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          0
+        ],
+        [
+          "OR",
+          7,
+          1
+        ],
+        [
+          "NAND",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          6
+        ],
+        [
+          "XNOR",
+          11,
+          5
+        ],
+        [
+          "AND",
+          12,
+          8
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 357,
+      "seconds": 0.020131866999918202,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_xor_tree",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          2,
+          1
+        ],
+        [
+          "AND",
+          2,
+          0
+        ],
+        [
+          "AND",
+          1,
+          3
+        ],
+        [
+          "AND",
+          0,
+          4
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "AND",
+          9,
+          10
+        ],
+        [
+          "XOR",
+          11,
+          4
+        ],
+        [
+          "XNOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.0896217440001692,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_xor_tree",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          4
+        ],
+        [
+          "AND",
+          3,
+          0
+        ],
+        [
+          "AND",
+          4,
+          1
+        ],
+        [
+          "AND",
+          0,
+          2
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "AND",
+          9,
+          10
+        ],
+        [
+          "XOR",
+          11,
+          2
+        ],
+        [
+          "XNOR",
+          12,
+          1
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 329,
+      "seconds": 0.020488494999881368,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_xor_tree",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          4,
+          1
+        ],
+        [
+          "AND",
+          4,
+          2
+        ],
+        [
+          "AND",
+          1,
+          3
+        ],
+        [
+          "AND",
+          2,
+          0
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "AND",
+          9,
+          10
+        ],
+        [
+          "XOR",
+          11,
+          0
+        ],
+        [
+          "XNOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 15,
+      "closure_calls": 16,
+      "multiplications": 9310,
+      "seconds": 0.08494103399993946,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_xor_tree",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          1,
+          4
+        ],
+        [
+          "AND",
+          1,
+          2
+        ],
+        [
+          "AND",
+          4,
+          3
+        ],
+        [
+          "AND",
+          2,
+          0
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "AND",
+          9,
+          10
+        ],
+        [
+          "XOR",
+          11,
+          0
+        ],
+        [
+          "XNOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 360,
+      "seconds": 0.020396437000044898,
+      "backtracks": 0
+    },
+    {
+      "kind": "nand_diamond_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          2,
+          1
+        ],
+        [
+          "NAND",
+          5,
+          3
+        ],
+        [
+          "NAND",
+          5,
+          0
+        ],
+        [
+          "NAND",
+          6,
+          7
+        ],
+        [
+          "NAND",
+          8,
+          4
+        ],
+        [
+          "NAND",
+          6,
+          4
+        ],
+        [
+          "NAND",
+          9,
+          10
+        ],
+        [
+          "NAND",
+          11,
+          2
+        ],
+        [
+          "NAND",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 9310,
+      "seconds": 0.0830288100000871,
+      "backtracks": 0
+    },
+    {
+      "kind": "nand_diamond_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          4,
+          0
+        ],
+        [
+          "NAND",
+          5,
+          2
+        ],
+        [
+          "NAND",
+          5,
+          3
+        ],
+        [
+          "NAND",
+          6,
+          7
+        ],
+        [
+          "NAND",
+          8,
+          1
+        ],
+        [
+          "NAND",
+          6,
+          1
+        ],
+        [
+          "NAND",
+          9,
+          10
+        ],
+        [
+          "NAND",
+          11,
+          4
+        ],
+        [
+          "NAND",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 330,
+      "seconds": 0.01984096799992585,
+      "backtracks": 0
+    },
+    {
+      "kind": "nand_diamond_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          4,
+          2
+        ],
+        [
+          "NAND",
+          5,
+          0
+        ],
+        [
+          "NAND",
+          5,
+          1
+        ],
+        [
+          "NAND",
+          6,
+          7
+        ],
+        [
+          "NAND",
+          8,
+          3
+        ],
+        [
+          "NAND",
+          6,
+          3
+        ],
+        [
+          "NAND",
+          9,
+          10
+        ],
+        [
+          "NAND",
+          11,
+          4
+        ],
+        [
+          "NAND",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 21,
+      "closure_calls": 22,
+      "multiplications": 9310,
+      "seconds": 0.08280149699999129,
+      "backtracks": 0
+    },
+    {
+      "kind": "nand_diamond_mesh",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          2,
+          0
+        ],
+        [
+          "NAND",
+          5,
+          3
+        ],
+        [
+          "NAND",
+          5,
+          1
+        ],
+        [
+          "NAND",
+          6,
+          7
+        ],
+        [
+          "NAND",
+          8,
+          4
+        ],
+        [
+          "NAND",
+          6,
+          4
+        ],
+        [
+          "NAND",
+          9,
+          10
+        ],
+        [
+          "NAND",
+          11,
+          2
+        ],
+        [
+          "NAND",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 324,
+      "seconds": 0.019249115000093298,
+      "backtracks": 0
+    }
+  ]
+}

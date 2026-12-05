@@ -1,0 +1,101 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 18.893693597000492,
+  "results": [
+    {
+      "kind": "clustered",
+      "weights": [
+        11,
+        8,
+        11,
+        9,
+        10,
+        12,
+        10,
+        10,
+        8,
+        10
+      ],
+      "target": 50,
+      "truth": "SAT",
+      "wall_seconds": 6.016513114999725,
+      "verdict": "TIMEOUT",
+      "seconds": null,
+      "variables": 17
+    },
+    {
+      "kind": "clustered",
+      "weights": [
+        11,
+        10,
+        10,
+        9,
+        11,
+        12,
+        11,
+        12,
+        10,
+        13
+      ],
+      "target": 107,
+      "truth": "UNSAT",
+      "wall_seconds": 0.8281543419998343,
+      "variables": 17,
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 13172,
+      "seconds": 0.8182514379996064,
+      "backtracks": 0
+    },
+    {
+      "kind": "small_repeated",
+      "weights": [
+        5,
+        3,
+        3,
+        2,
+        2,
+        3,
+        5,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "target": 30,
+      "truth": "SAT",
+      "wall_seconds": 6.0189699759994255,
+      "verdict": "TIMEOUT",
+      "seconds": null,
+      "variables": 24
+    },
+    {
+      "kind": "small_repeated",
+      "weights": [
+        2,
+        2,
+        2,
+        5,
+        5,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2,
+        5
+      ],
+      "target": 3,
+      "truth": "UNSAT",
+      "wall_seconds": 6.020069340000191,
+      "verdict": "TIMEOUT",
+      "seconds": null,
+      "variables": 24
+    }
+  ]
+}

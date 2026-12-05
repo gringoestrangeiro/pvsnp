@@ -1,0 +1,2170 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 6.523715447000086,
+  "results": [
+    {
+      "kind": "cycle_chord",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.2626219960002345,
+      "backtracks": 0
+    },
+    {
+      "kind": "cycle_chord",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.24069577299997036,
+      "backtracks": 0
+    },
+    {
+      "kind": "cycle_chord",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.5305412729999262,
+      "backtracks": 0
+    },
+    {
+      "kind": "cycle_chord",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.3046154319999914,
+      "backtracks": 0
+    },
+    {
+      "kind": "bipartite",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 0,
+      "seconds": 0.024364791000152763,
+      "backtracks": 0
+    },
+    {
+      "kind": "bipartite",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 0,
+      "seconds": 0.030788007999944966,
+      "backtracks": 0
+    },
+    {
+      "kind": "bipartite",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 0,
+      "seconds": 0.029896953999923426,
+      "backtracks": 0
+    },
+    {
+      "kind": "bipartite",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 0,
+      "seconds": 0.029643551999924966,
+      "backtracks": 0
+    },
+    {
+      "kind": "separator",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 5430,
+      "seconds": 0.04708008499983407,
+      "backtracks": 0
+    },
+    {
+      "kind": "separator",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 5528,
+      "seconds": 0.04965677099971799,
+      "backtracks": 0
+    },
+    {
+      "kind": "separator",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 4813,
+      "seconds": 0.04109931799985134,
+      "backtracks": 0
+    },
+    {
+      "kind": "separator",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "variables": 16,
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 6045,
+      "seconds": 0.05315343399979611,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_regularish",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.45424010300030204,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_regularish",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.4238372130002972,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_regularish",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.47847913600026004,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_regularish",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.5200425590001032,
+      "backtracks": 0
+    },
+    {
+      "kind": "triangle_ring",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.5103191429998333,
+      "backtracks": 0
+    },
+    {
+      "kind": "triangle_ring",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.24600502400016921,
+      "backtracks": 0
+    },
+    {
+      "kind": "triangle_ring",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.4694866830000137,
+      "backtracks": 0
+    },
+    {
+      "kind": "triangle_ring",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.29550027000004775,
+      "backtracks": 0
+    },
+    {
+      "kind": "two_cycle_bridge",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "variables": 16,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 25,
+      "closure_calls": 26,
+      "multiplications": 15232,
+      "seconds": 0.5493033819998345,
+      "backtracks": 0
+    },
+    {
+      "kind": "two_cycle_bridge",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.27935348300025,
+      "backtracks": 0
+    },
+    {
+      "kind": "two_cycle_bridge",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.3347620170002301,
+      "backtracks": 0
+    },
+    {
+      "kind": "two_cycle_bridge",
+      "vertices": 9,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "variables": 15,
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 24,
+      "closure_calls": 25,
+      "multiplications": 12000,
+      "seconds": 0.28535193200013964,
+      "backtracks": 0
+    }
+  ]
+}

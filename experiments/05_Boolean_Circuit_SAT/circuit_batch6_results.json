@@ -1,0 +1,2112 @@
+{
+  "engine_sha256": "1578d59de98e1a333021ae3750e4aeda86f9b4302914d97518244acabfea1e25",
+  "wall_seconds": 2.3087243200000103,
+  "results": [
+    {
+      "kind": "carry_propagation",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          4,
+          2
+        ],
+        [
+          "AND",
+          4,
+          2
+        ],
+        [
+          "AND",
+          5,
+          0
+        ],
+        [
+          "OR",
+          6,
+          7
+        ],
+        [
+          "XOR",
+          1,
+          3
+        ],
+        [
+          "AND",
+          1,
+          3
+        ],
+        [
+          "AND",
+          8,
+          9
+        ],
+        [
+          "OR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          5
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 16,
+      "closure_calls": 17,
+      "multiplications": 9310,
+      "seconds": 0.1451418990000093,
+      "backtracks": 0
+    },
+    {
+      "kind": "carry_propagation",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          3,
+          4
+        ],
+        [
+          "AND",
+          3,
+          4
+        ],
+        [
+          "AND",
+          5,
+          2
+        ],
+        [
+          "OR",
+          6,
+          7
+        ],
+        [
+          "XOR",
+          1,
+          0
+        ],
+        [
+          "AND",
+          1,
+          0
+        ],
+        [
+          "AND",
+          8,
+          9
+        ],
+        [
+          "OR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          5
+        ]
+      ],
+      "targets": [
+        [
+          4,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 17,
+      "closure_calls": 18,
+      "multiplications": 9310,
+      "seconds": 0.10194156500006102,
+      "backtracks": 0
+    },
+    {
+      "kind": "carry_propagation",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          4,
+          0
+        ],
+        [
+          "AND",
+          4,
+          0
+        ],
+        [
+          "AND",
+          5,
+          1
+        ],
+        [
+          "OR",
+          6,
+          7
+        ],
+        [
+          "XOR",
+          2,
+          3
+        ],
+        [
+          "AND",
+          2,
+          3
+        ],
+        [
+          "AND",
+          8,
+          9
+        ],
+        [
+          "OR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          5
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 9310,
+      "seconds": 0.09393894200002251,
+      "backtracks": 0
+    },
+    {
+      "kind": "carry_propagation",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XOR",
+          3,
+          4
+        ],
+        [
+          "AND",
+          3,
+          4
+        ],
+        [
+          "AND",
+          5,
+          1
+        ],
+        [
+          "OR",
+          6,
+          7
+        ],
+        [
+          "XOR",
+          0,
+          2
+        ],
+        [
+          "AND",
+          0,
+          2
+        ],
+        [
+          "AND",
+          8,
+          9
+        ],
+        [
+          "OR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          5
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 17,
+      "closure_calls": 18,
+      "multiplications": 9310,
+      "seconds": 0.16211627799998496,
+      "backtracks": 0
+    },
+    {
+      "kind": "demorgan_miter",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          2,
+          1
+        ],
+        [
+          "NOR",
+          3,
+          0
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "OR",
+          2,
+          1
+        ],
+        [
+          "AND",
+          3,
+          0
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          4
+        ],
+        [
+          "XOR",
+          10,
+          4
+        ],
+        [
+          "XNOR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 9310,
+      "seconds": 0.10781109999993532,
+      "backtracks": 0
+    },
+    {
+      "kind": "demorgan_miter",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          2,
+          0
+        ],
+        [
+          "NOR",
+          3,
+          1
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "OR",
+          2,
+          0
+        ],
+        [
+          "AND",
+          3,
+          1
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          4
+        ],
+        [
+          "XOR",
+          10,
+          4
+        ],
+        [
+          "XNOR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          12,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 21,
+      "closure_calls": 22,
+      "multiplications": 9310,
+      "seconds": 0.11296079999988251,
+      "backtracks": 0
+    },
+    {
+      "kind": "demorgan_miter",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          2,
+          4
+        ],
+        [
+          "NOR",
+          3,
+          0
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "OR",
+          2,
+          4
+        ],
+        [
+          "AND",
+          3,
+          0
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          1
+        ],
+        [
+          "XOR",
+          10,
+          1
+        ],
+        [
+          "XNOR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 4171,
+      "seconds": 0.0356250170000294,
+      "backtracks": 0
+    },
+    {
+      "kind": "demorgan_miter",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          1,
+          2
+        ],
+        [
+          "NOR",
+          0,
+          3
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "OR",
+          1,
+          2
+        ],
+        [
+          "AND",
+          0,
+          3
+        ],
+        [
+          "NOR",
+          8,
+          9
+        ],
+        [
+          "XOR",
+          7,
+          4
+        ],
+        [
+          "XOR",
+          10,
+          4
+        ],
+        [
+          "XNOR",
+          11,
+          12
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 21,
+      "closure_calls": 22,
+      "multiplications": 9310,
+      "seconds": 0.1082930679999663,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_selectors",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          4,
+          3
+        ],
+        [
+          "NOR",
+          4,
+          2
+        ],
+        [
+          "OR",
+          5,
+          6
+        ],
+        [
+          "AND",
+          7,
+          0
+        ],
+        [
+          "NAND",
+          7,
+          1
+        ],
+        [
+          "XOR",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          3
+        ],
+        [
+          "OR",
+          11,
+          2
+        ],
+        [
+          "XOR",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 23,
+      "closure_calls": 24,
+      "multiplications": 9310,
+      "seconds": 0.08873353900003167,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_selectors",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          4
+        ],
+        [
+          "NOR",
+          3,
+          2
+        ],
+        [
+          "OR",
+          5,
+          6
+        ],
+        [
+          "AND",
+          7,
+          0
+        ],
+        [
+          "NAND",
+          7,
+          1
+        ],
+        [
+          "XOR",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          4
+        ],
+        [
+          "OR",
+          11,
+          2
+        ],
+        [
+          "XOR",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.08730572500007838,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_selectors",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          1
+        ],
+        [
+          "NOR",
+          3,
+          0
+        ],
+        [
+          "OR",
+          5,
+          6
+        ],
+        [
+          "AND",
+          7,
+          4
+        ],
+        [
+          "NAND",
+          7,
+          2
+        ],
+        [
+          "XOR",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          1
+        ],
+        [
+          "OR",
+          11,
+          0
+        ],
+        [
+          "XOR",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.09039455399988583,
+      "backtracks": 0
+    },
+    {
+      "kind": "crossed_selectors",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          2,
+          1
+        ],
+        [
+          "NOR",
+          2,
+          3
+        ],
+        [
+          "OR",
+          5,
+          6
+        ],
+        [
+          "AND",
+          7,
+          4
+        ],
+        [
+          "NAND",
+          7,
+          0
+        ],
+        [
+          "XOR",
+          8,
+          9
+        ],
+        [
+          "AND",
+          10,
+          1
+        ],
+        [
+          "OR",
+          11,
+          3
+        ],
+        [
+          "XOR",
+          12,
+          7
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 19,
+      "closure_calls": 20,
+      "multiplications": 9310,
+      "seconds": 0.09259138900006292,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_parity",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          3,
+          1
+        ],
+        [
+          "AND",
+          1,
+          4
+        ],
+        [
+          "AND",
+          4,
+          0
+        ],
+        [
+          "AND",
+          0,
+          2
+        ],
+        [
+          "AND",
+          2,
+          3
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "XOR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 15,
+      "closure_calls": 16,
+      "multiplications": 9310,
+      "seconds": 0.08767629399994803,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_parity",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          0,
+          3
+        ],
+        [
+          "AND",
+          3,
+          1
+        ],
+        [
+          "AND",
+          1,
+          2
+        ],
+        [
+          "AND",
+          2,
+          4
+        ],
+        [
+          "AND",
+          4,
+          0
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "XOR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 9310,
+      "seconds": 0.096221585999956,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_parity",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          1,
+          0
+        ],
+        [
+          "AND",
+          0,
+          2
+        ],
+        [
+          "AND",
+          2,
+          3
+        ],
+        [
+          "AND",
+          3,
+          4
+        ],
+        [
+          "AND",
+          4,
+          1
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "XOR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "UNSAT",
+      "verdict": "UNSAT",
+      "witness": null,
+      "reason": "unconditioned constant refutation",
+      "degree": 4,
+      "probes": 0,
+      "closure_calls": 1,
+      "multiplications": 3355,
+      "seconds": 0.031026919000169073,
+      "backtracks": 0
+    },
+    {
+      "kind": "product_parity",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "AND",
+          0,
+          4
+        ],
+        [
+          "AND",
+          4,
+          3
+        ],
+        [
+          "AND",
+          3,
+          2
+        ],
+        [
+          "AND",
+          2,
+          1
+        ],
+        [
+          "AND",
+          1,
+          0
+        ],
+        [
+          "XOR",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          7,
+          8
+        ],
+        [
+          "XOR",
+          10,
+          11
+        ],
+        [
+          "XOR",
+          12,
+          9
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 20,
+      "closure_calls": 21,
+      "multiplications": 9310,
+      "seconds": 0.09679835599990838,
+      "backtracks": 0
+    },
+    {
+      "kind": "masked_comparator",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          2,
+          4
+        ],
+        [
+          "XNOR",
+          0,
+          1
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          2,
+          0
+        ],
+        [
+          "AND",
+          8,
+          3
+        ],
+        [
+          "OR",
+          7,
+          9
+        ],
+        [
+          "NAND",
+          4,
+          1
+        ],
+        [
+          "AND",
+          10,
+          11
+        ],
+        [
+          "XNOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 18,
+      "closure_calls": 19,
+      "multiplications": 9310,
+      "seconds": 0.10400866400004816,
+      "backtracks": 0
+    },
+    {
+      "kind": "masked_comparator",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          1,
+          2
+        ],
+        [
+          "XNOR",
+          0,
+          3
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          1,
+          0
+        ],
+        [
+          "AND",
+          8,
+          4
+        ],
+        [
+          "OR",
+          7,
+          9
+        ],
+        [
+          "NAND",
+          2,
+          3
+        ],
+        [
+          "AND",
+          10,
+          11
+        ],
+        [
+          "XNOR",
+          12,
+          4
+        ]
+      ],
+      "targets": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.11010718400007136,
+      "backtracks": 0
+    },
+    {
+      "kind": "masked_comparator",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          1,
+          2
+        ],
+        [
+          "XNOR",
+          4,
+          0
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          1,
+          4
+        ],
+        [
+          "AND",
+          8,
+          3
+        ],
+        [
+          "OR",
+          7,
+          9
+        ],
+        [
+          "NAND",
+          2,
+          0
+        ],
+        [
+          "AND",
+          10,
+          11
+        ],
+        [
+          "XNOR",
+          12,
+          3
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 23,
+      "closure_calls": 24,
+      "multiplications": 9310,
+      "seconds": 0.0970391399998789,
+      "backtracks": 0
+    },
+    {
+      "kind": "masked_comparator",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "XNOR",
+          0,
+          3
+        ],
+        [
+          "XNOR",
+          1,
+          2
+        ],
+        [
+          "AND",
+          5,
+          6
+        ],
+        [
+          "XOR",
+          0,
+          1
+        ],
+        [
+          "AND",
+          8,
+          4
+        ],
+        [
+          "OR",
+          7,
+          9
+        ],
+        [
+          "NAND",
+          3,
+          2
+        ],
+        [
+          "AND",
+          10,
+          11
+        ],
+        [
+          "XNOR",
+          12,
+          4
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.13164192299996103,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_nand",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          1,
+          2
+        ],
+        [
+          "NAND",
+          1,
+          5
+        ],
+        [
+          "NAND",
+          6,
+          5
+        ],
+        [
+          "NAND",
+          2,
+          7
+        ],
+        [
+          "NAND",
+          8,
+          5
+        ],
+        [
+          "NAND",
+          6,
+          1
+        ],
+        [
+          "NAND",
+          2,
+          7
+        ],
+        [
+          "NAND",
+          7,
+          11
+        ],
+        [
+          "NAND",
+          3,
+          4
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 23,
+      "closure_calls": 24,
+      "multiplications": 9310,
+      "seconds": 0.07973995999986982,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_nand",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          3,
+          0
+        ],
+        [
+          "NAND",
+          5,
+          1
+        ],
+        [
+          "NAND",
+          3,
+          0
+        ],
+        [
+          "NAND",
+          5,
+          0
+        ],
+        [
+          "NAND",
+          8,
+          7
+        ],
+        [
+          "NAND",
+          3,
+          4
+        ],
+        [
+          "NAND",
+          9,
+          4
+        ],
+        [
+          "NAND",
+          6,
+          11
+        ],
+        [
+          "NAND",
+          9,
+          1
+        ]
+      ],
+      "targets": [
+        [
+          5,
+          0
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.07379062499990141,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_nand",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          0,
+          1
+        ],
+        [
+          "NAND",
+          2,
+          4
+        ],
+        [
+          "NAND",
+          3,
+          0
+        ],
+        [
+          "NAND",
+          0,
+          3
+        ],
+        [
+          "NAND",
+          8,
+          7
+        ],
+        [
+          "NAND",
+          0,
+          6
+        ],
+        [
+          "NAND",
+          9,
+          10
+        ],
+        [
+          "NAND",
+          9,
+          8
+        ],
+        [
+          "NAND",
+          12,
+          2
+        ]
+      ],
+      "targets": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          0
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.07351242499998989,
+      "backtracks": 0
+    },
+    {
+      "kind": "random_nand",
+      "n": 14,
+      "inputs": 5,
+      "gates": [
+        [
+          "NAND",
+          4,
+          2
+        ],
+        [
+          "NAND",
+          3,
+          4
+        ],
+        [
+          "NAND",
+          6,
+          5
+        ],
+        [
+          "NAND",
+          7,
+          6
+        ],
+        [
+          "NAND",
+          1,
+          5
+        ],
+        [
+          "NAND",
+          4,
+          5
+        ],
+        [
+          "NAND",
+          10,
+          0
+        ],
+        [
+          "NAND",
+          4,
+          0
+        ],
+        [
+          "NAND",
+          6,
+          4
+        ]
+      ],
+      "targets": [
+        [
+          13,
+          1
+        ]
+      ],
+      "truth": "SAT",
+      "verdict": "SAT",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "verified complete witness",
+      "degree": 4,
+      "probes": 22,
+      "closure_calls": 23,
+      "multiplications": 9310,
+      "seconds": 0.08811220100005812,
+      "backtracks": 0
+    }
+  ]
+}

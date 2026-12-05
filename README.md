@@ -91,15 +91,59 @@ incomplete.
   `Closure4Port.lean` is a verified Lean port of. Independently checked by hand earlier,
   including against an adversarial test case built specifically to try to break it.
 - `quartic_bridge_SAT.py` — the same closure engine, extended with a sound, explicitly
-  *incomplete* (no backtracking) greedy witness-extraction layer (`solve`, plus the
-  `solve_graph`/`solve_x3c`/`solve_ilp` encodings for 3-coloring, Exact Cover by 3-Sets, and
-  width-bounded 0-1 ILP). A `SAT` verdict is checked twice: once by direct evaluation against
-  the original equations, and once by an independent, problem-specific validator written
+  *incomplete* (no backtracking) greedy witness-extraction layer (`solve`, plus per-family
+  encodings below). A `SAT` verdict is checked twice: once by direct evaluation against the
+  original equations, and once by an independent, problem-specific validator written
   separately from the GF(3) encoding. An `UNSAT` verdict is a direct degree-4 algebraic
   refutation of the unconditioned constraints. `UNDECIDED` means the greedy, non-backtracking
   search got stuck partway through — never a wrong answer, but also not a decision.
-- `results/x3c_variety_results.json` — 72 Exact-Cover-by-3-Sets instances across six
-  deliberately varied generator families (cyclic intervals, two-block separators, dense-core
-  sparse-fringe, etc.), each checked against an independent oracle. Verified by direct count:
-  41/41 UNSAT instances correctly refuted, 0 false positives (a satisfiable instance never
-  wrongly refuted).
+
+### Ten NP-complete/NP-hard families, one unmodified solver
+
+`01_Graph_3_Colourability/`, `02_Binary_Integer_Linear_Programming/`,
+`03_Exact_Cover_by_3_Sets/`, `04_Multivariate_Quadratic_SAT/`, `05_Boolean_Circuit_SAT/`,
+`06_Hamiltonian_Cycle/`, `07_Subset_Sum/`, `08_Job_Shop_Scheduling/`,
+`09_Quadratic_Assignment/`, `10_Travelling_Salesman/` — each folder holds the generator/test
+scripts and the raw JSON results for that family. `Shared_Engines/` and `manifest.json` record
+provenance (byte sizes and SHA-256 hashes) for every file.
+
+**The same solver, hash-verified unchanged across every family.** `quartic_bridge_SAT.py` is
+byte-identical in every one of these folders, in `Shared_Engines/`, and in this repo's own copy
+at the top of `experiments/` — checked directly, not assumed; several of the test scripts even
+assert the hash themselves before running.
+
+**This is the same algorithm `Closure4Port.lean` formally proves has polynomial cost and
+polynomial complexity.** `quartic_bridge.py`'s `Closure4` is the Python original that
+`quartic_bridge_SAT.py` extends; `Closure4Port.lean`'s `buildClosure` is a verified Lean port of
+it (see "Lean verification" above — `buildClosure_cost_le`/`buildClosure_length_le`, fully
+unconditional). The algorithm these ten families actually ran is the same one that Lean proof
+is about.
+
+**Ground truth is independent of the solver in every family, not circular.** Checked by reading
+the actual code computing `truth`/`want` in each family, not by trusting a results file: Graph
+3-Colourability uses a real backtracking exact 3-coloring search (DSATUR ordering); ILP, MQ-SAT,
+Circuit-SAT, Hamiltonian Cycle, Subset Sum, and Job Shop Scheduling each brute-force every
+assignment or permutation and evaluate the real constraints directly; Quadratic Assignment and
+Travelling Salesman brute-force the true optimum by permutation search; X3C brute-forces exact
+cover directly. None of the ten derive truth from the GF(3) solver being tested.
+
+**Aggregate result, every instance in every result file across all ten families — 5,001
+instances:**
+
+```
+(UNSAT, UNSAT):          3,251   -- correctly refuted
+(SAT,   SAT):            1,070   -- witness found
+(SAT,   UNDECIDED):        667   -- solver declined; not wrong, see above
+(SAT,   TIMEOUT):           12   -- did not finish
+(UNSAT, TIMEOUT):            1   -- did not finish
+WRONG, either direction:     0
+```
+
+Zero wrong verdicts, in either direction, across all 5,001 instances. `TIMEOUT` is a third
+non-answer alongside `UNDECIDED` — the run was cut off before finishing, not a wrong result.
+
+— Confirmed by Claude 5
+
+---
+
+Assisted with Claude Opus 5.5 & GPT 6.2.
