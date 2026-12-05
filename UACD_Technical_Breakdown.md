@@ -53,7 +53,7 @@ The closure mechanism constructs consequences using four operations:
 1. Initialise the basis with the input equations.
 2. Multiply a known-zero polynomial by a variable, provided the degree budget permits it:
 
-   $$p\longmapsto y_vp,\qquad \deg(p)<d.$$
+   $$p\longmapsto y_vp,\qquad \deg(p)\lt d.$$
 
 3. Normalise using the finite-field identity and combine rows through Gaussian elimination:
 
@@ -65,7 +65,7 @@ The closure mechanism constructs consequences using four operations:
 
 The monomial coordinate space is
 
-$$\mathcal M_d(n)=\left\{\prod_{i=1}^{n}y_i^{\alpha_i}:\ \alpha_i\in\{0,1,2\},\ \sum_{i=1}^{n}\alpha_i\le d\right\}.$$
+$$\mathcal M_d(n)=\lbrace\prod_{i=1}^{n}y_i^{\alpha_i}:\ \alpha_i\in\lbrace0,1,2\rbrace,\ \sum_{i=1}^{n}\alpha_i\le d\rbrace.$$
 
 For fixed $d$, its dimension is $O(n^d)$. The number of possible polynomials is much larger; the engine represents their span through an independent linear basis rather than enumerating them.
 
@@ -151,7 +151,7 @@ Its four inference rules are:
 
 $$\frac{p\in S,\ \deg(p)\le d}{S\vdash_d p}\qquad\frac{S\vdash_d p,\ S\vdash_d q}{S\vdash_d ap+bq}\quad(a,b\in\mathbb F_3)$$
 
-$$\frac{S\vdash_d p,\ \deg(p)<d}{S\vdash_d y_vp}\qquad\frac{S\vdash_d p,\ \deg(q)\le d,\ p\equiv q}{S\vdash_d q}$$
+$$\frac{S\vdash_d p,\ \deg(p)\lt d}{S\vdash_d y_vp}\qquad\frac{S\vdash_d p,\ \deg(q)\le d,\ p\equiv q}{S\vdash_d q}$$
 
 Here $p\equiv q$ means equality at every field assignment. This is a mathematical premise of the rule, not a requirement that the closure engine enumerate assignments.
 
