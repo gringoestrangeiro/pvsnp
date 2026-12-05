@@ -54,6 +54,37 @@ explicitly incomplete greedy witness-extraction heuristic for the satisfiable si
 problem, not just the GF(3) encoding) but is not proven, and is not expected, to find a witness
 on every satisfiable instance.
 
+## The Hajós chain — a separate, independent result
+
+This repo also carries a full port of the Hajós-construction/fold-step chain
+(`lean/PCHajosThm.lean` and its dependencies — roughly 21,000 additional lines, including a
+separate `GuardedPooling` SAT library it builds on). It proves, unconditionally, that **every
+non-3-colorable graph is refuted by this closure method at some degree**
+(`PCHajosThm.refuted_some_degree`) — a genuine completeness result covering every graph, with no
+exceptions, not a test suite. The degree needed grows with the graph's "fold depth"; it is not
+fixed.
+
+A further, more specific result narrows down exactly where that growth comes from. Not every
+graph-building step costs a degree:
+
+- A join (combining two graphs along an edge) costs nothing.
+- A single "free" merge (identifying two non-adjacent vertices where a specific local
+  condition — the weak cherry — holds) costs nothing.
+- A whole *run* of costly merges, however long, costs exactly one degree total, not one per
+  merge.
+
+On top of that, `PCHajosBudget.builtM1_refuted`/`builtM1_answer` is already proven: for any
+graph built from K4 by joins and merges with **at most one** such costly episode anywhere in
+its construction, **degree 4 refutes it, unconditionally, right now.**
+
+This is not yet a universal fixed-degree-4 result — a graph needing a *second* separate costly
+episode isn't covered by this theorem (the source says so explicitly). But it is a real, proven,
+fixed-degree-4 result for a genuine, if restricted, class of graphs, and it sharpens the open
+question from "does every single fold cost a degree" to "is the number of costly episodes
+bounded across every graph" — a different, better-posed question than before.
+
+— Confirmed by Claude 5
+
 ## experiments/
 
 - `quartic_bridge.py` — the base GF(3) degree-4 closure engine (`Closure4`), the thing

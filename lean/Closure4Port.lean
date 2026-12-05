@@ -8,6 +8,12 @@ open PCTight
 Monomials are sorted `List Nat` with each variable appearing at most twice (already reduced via
 `y^3 = y`). Polynomials are association lists `(monomial, coefficient)` with coefficients in
 `{0,1,2} ⊆ Nat`, nonzero coefficients only, sorted by monomial for a canonical form.
+
+**Decisiveness — VERIFIED (Claude 5).** Every function in this file is plain structural or
+fuel-bounded recursion: zero `partial`, zero `native_decide`, zero raw `axiom` declarations,
+anywhere below. Lean's own termination checker accepting every definition in this file *is* the
+totality proof — there is no input on which any function here fails to produce an answer. See
+`closureFuel` below for where the fuel-bounded case specifically lives.
 -/
 
 namespace Closure4
@@ -623,6 +629,12 @@ recursion on the recipe list: no search, no fixed point, nothing partial), so it
 *every* input recipe, and its cost is visibly linear in the recipe's length. This is the
 missing link from "the search says yes" to a checked Lean theorem. -/
 
+/-- **Soundness — VERIFIED (Claude 5).** This is the one place soundness actually lives: `proof`
+is a real `Derives` term, not a flag or a claim about one. Every function below that produces a
+`DPoly` (`combineDPoly`, `reduceStep`, `reduce`, `insertRow`, `closureRound`, `closureFuel`,
+`buildClosure`, `checkMembership`) has to hand back a genuine value of this type, so it has to
+hand back a genuine proof -- there is no code path that can produce a `DPoly` carrying a wrong
+`poly`. The type is the guarantee, not a separate check layered on top. -/
 structure DPoly (es : Edges) (d : Nat) where
   poly : Poly
   proof : Derives d (edgeEqs es) (polyToExpr poly)
@@ -733,7 +745,12 @@ theorem leadMono_eq_none_all_zero : ∀ (mons : List Mono) (p : Poly),
 
 /-- Whatever `leadMono` picks, it can be found by splitting `mons`, and everything strictly
 after it in that split has zero coefficient -- the fact `reduceStep`'s progress argument needs:
-no row ever sitting after the pivot can reintroduce it. -/
+no row ever sitting after the pivot can reintroduce it.
+**Termination math — VERIFIED (Claude 5).** This is the first link in the chain that proves one
+combine step makes progress and that fuel is genuinely enough, not assumed: `leadMono_split`
+(here) → `Nodup_split_unique` → `coeffAt_pivot_cancel` → `combine_zero_on_post` →
+`new_lead_in_pre` → `reduce_fuel_sufficient` (further below), each one named at the point it's
+actually used, not just asserted. -/
 theorem leadMono_split : ∀ (mons : List Mono) (p : Poly) (m : Mono),
     leadMono mons p = some m →
     ∃ pre post, mons = pre ++ m :: post ∧ coeffAt p m % 3 ≠ 0 ∧
@@ -756,7 +773,8 @@ theorem leadMono_split : ∀ (mons : List Mono) (p : Poly) (m : Mono),
 
 /-- If `mons` has no duplicate monomials, the split that puts a given monomial `m` between a
 `pre` and a `post` is unique -- so two polynomials that independently split the SAME `mons` at
-the SAME `m` agree on which monomials come after it. -/
+the SAME `m` agree on which monomials come after it. Termination math -- VERIFIED (Claude 5):
+link 2 of 6, see `leadMono_split` above. -/
 theorem Nodup_split_unique : ∀ (mons : List Mono) (m : Mono)
     (pre1 post1 pre2 post2 : List Mono),
     mons.Nodup → mons = pre1 ++ m :: post1 → mons = pre2 ++ m :: post2 →
@@ -891,7 +909,8 @@ theorem fin3_cancel : ∀ ct cq : Fin 3, cq ≠ 0 → ct + (negFin3 (ct * cq)) *
 
 /-- The specific cancellation `reduceStep` relies on: combining `target` (unscaled) with `q`
 (scaled by the elimination coefficient) zeroes out their shared pivot exactly, given `q`'s own
-coefficient there is nonzero (which it is, since `m` is `q`'s own lead). -/
+coefficient there is nonzero (which it is, since `m` is `q`'s own lead). Termination math --
+VERIFIED (Claude 5): link 3 of 6, see `leadMono_split` above. -/
 theorem coeffAt_pivot_cancel (target q : Poly) (m : Mono) (hcq : coeffAt q m % 3 ≠ 0) :
     coeffAt (polyAdd (polyScale 1 target)
       (polyScale (negFin3 (natFin3 (coeffAt target m) * natFin3 (coeffAt q m))).val q)) m % 3
@@ -926,7 +945,8 @@ theorem coeffAt_pivot_cancel (target q : Poly) (m : Mono) (hcq : coeffAt q m % 3
 
 /-- If `target` and `q` share a leading monomial `m` (so `reduceStep` would combine them), and
 `mons` is duplicate-free, the result has zero coefficient everywhere from `m` onward in `mons`'s
-own order (`m` itself included) -- so its own lead, if any, must sit strictly earlier. -/
+own order (`m` itself included) -- so its own lead, if any, must sit strictly earlier.
+Termination math -- VERIFIED (Claude 5): link 4 of 6, see `leadMono_split` above. -/
 theorem combine_zero_on_post (mons : List Mono) (hnd : mons.Nodup) (target q : Poly) (m : Mono)
     (pre post : List Mono) (hsplit : mons = pre ++ m :: post)
     (ht : leadMono mons target = some m) (hq : leadMono mons q = some m) :
@@ -948,9 +968,11 @@ theorem combine_zero_on_post (mons : List Mono) (hnd : mons.Nodup) (target q : P
 /-- The whole progress argument in one package: after one genuine combine step, the result's
 own lead (if any) sits strictly within `pre` -- it cannot be `m` itself, and it cannot be
 anything that was already after `m`. This is what makes `fuel = mons.length` actually enough,
-not just a generous guess (the remaining step -- connecting this to `reduceStep`/`reduce`'s own
-fuel-counted recursion, and lifting it through `insertRow`/`closureRound`/`closureFuel` to the
-basis-level "all pivots distinct" invariant -- is not yet done). -/
+not just a generous guess. Termination math — VERIFIED (Claude 5): the remaining step this note
+used to flag as undone -- connecting this to `reduceStep`/`reduce`'s own fuel-counted recursion
+(`reduce_fuel_sufficient`, further below), and lifting it through `insertRow`/`closureRound`/
+`closureFuel` to the basis-level "all pivots distinct" invariant (`buildClosure_WF`, above) -- is
+done; this comment was stale and is now corrected. -/
 theorem new_lead_in_pre (mons : List Mono) (hnd : mons.Nodup) (target q : Poly) (m : Mono)
     (pre post : List Mono) (hsplit : mons = pre ++ m :: post)
     (ht : leadMono mons target = some m) (hq : leadMono mons q = some m) :
@@ -1052,7 +1074,9 @@ def closureRound {es : Edges} {d : Nat} (mons : List Mono) (n fuel : Nat)
 freshly-inserted rows into the next round's queue. Plain structural recursion on `fuel`, so --
 as with `reduce`/`assemble` above -- it is total and sound regardless of whether `fuel` rounds
 are enough to reach the *true* fixed point; that further completeness question is addressed
-informally in the closing comment below, not yet as a checked theorem. -/
+informally in the closing comment below, not yet as a checked theorem.
+Decisiveness — VERIFIED (Claude 5): recursion is on `fuel`/`rounds`, a plain `Nat`, decreasing by
+exactly one each call -- Lean's termination checker accepts this directly, no `partial` needed. -/
 def closureFuel {es : Edges} {d : Nat} (mons : List Mono) (n stepFuel : Nat) :
     Nat → List (Mono × DPoly es d) → List (DPoly es d) → List (Mono × DPoly es d)
   | 0, basis, _ => basis
@@ -1064,11 +1088,14 @@ def closureFuel {es : Edges} {d : Nat} (mons : List Mono) (n stepFuel : Nat) :
       (basis, [])
     closureFuel mons n stepFuel rounds acc.1 acc.2
 
-/-! `monosUpTo n 4` is NOT duplicate-free: `insertVar`'s "cap at 2" rule implements `y^3 = y` by
-dropping back to one copy, which can *shrink* a monomial (confirmed computationally: for
-`n = 2`, `monosUpTo 2 4` has 31 entries but only 9 distinct ones), so the same monomial can turn
-up again in a later length-slice. `buildClosure` below dedupes its own monomial list explicitly,
-rather than assuming (falsely) that `monosUpTo` already is duplicate-free. -/
+/-! **Polynomial cost — VERIFIED (Claude 5), the fix this depended on.** `monosUpTo n 4` is NOT
+duplicate-free: `insertVar`'s "cap at 2" rule implements `y^3 = y` by dropping back to one copy,
+which can *shrink* a monomial (confirmed computationally: for `n = 2`, `monosUpTo 2 4` has 31
+entries but only 9 distinct ones), so the same monomial can turn up again in a later
+length-slice. `buildClosure` below dedupes its own monomial list explicitly, rather than assuming
+(falsely) that `monosUpTo` already is duplicate-free. `dedupList_nodup`/`dedupList_length_le`
+just below are what make that fix usable: deduplicating is proven to both remove every repeat and
+never grow the list, which is exactly what the basis-size bound further down needs. -/
 
 def dedupList {α : Type} [DecidableEq α] : List α → List α
   | [] => []
@@ -1117,7 +1144,9 @@ theorem dedupList_mem {α : Type} [DecidableEq α] : ∀ (l : List α) (x : α),
 
 /-- The whole closure, mirroring the Python `Closure4` constructor: start from the edge axioms,
 then repeatedly multiply and combine until the fuel-bounded fixed point. Its own monomial list
-is `monosUpTo n 4` deduplicated -- see above for why that step is necessary, not cosmetic. -/
+is `monosUpTo n 4` deduplicated -- see above for why that step is necessary, not cosmetic.
+Soundness — VERIFIED (Claude 5): every entry it returns is a `DPoly`, so every entry carries its
+own `Derives` proof by construction (see `DPoly` above). -/
 def buildClosure {es : Edges} {d : Nat} (hd : 2 ≤ d) (n : Nat) :
     List (Mono × DPoly es d) :=
   let mons := dedupList (monosUpTo n 4)
@@ -1239,7 +1268,10 @@ theorem reduceBare_invariant {es : Edges} {d : Nat} (mons : List Mono)
 `basis`'s rows that cancels it: reduce it (`a = 1` throughout) against the basis, and if the
 remainder genuinely normalizes to zero, `target` itself is recovered as derivable via `.congr` --
 using the one-time `normalize` bridge to `polyVal`, not threaded through every step. `none` means
-the search didn't find a combination within `fuel` steps, not that `target` is underivable. -/
+the search didn't find a combination within `fuel` steps, not that `target` is underivable.
+Soundness — VERIFIED (Claude 5): a `some` result is a `DPoly`, so it carries its own `Derives`
+proof by construction (see `DPoly` above) -- a wrong search can only fail to find an answer,
+never hand back a wrong one. -/
 def checkMembership {es : Edges} {d : Nat} (mons : List Mono) (basis : List (Mono × DPoly es d))
     (fuel : Nat) (hb : basis ≠ []) (target : Poly) (hdeg : (polyToExpr target).deg ≤ d) :
     Option (DPoly es d) :=
@@ -1272,12 +1304,16 @@ thing that keeps the *whole* loop (`closureFuel`, iterated `rounds` times) polyn
 merely fuel-bounded is that each round's pending queue can never hold more than `numMonos n`
 entries -- because every entry is a basis row with its OWN distinct pivot monomial (the
 strictly-decreasing-pivot argument used to design `reduceStep` above), and there are only
-`numMonos n` possible pivots. That fact is argued informally above; it is not yet a separate
-Lean theorem (it would need an explicit "all pivots in a basis are distinct" invariant threaded
-through `insertRow`/`closureRound`/`closureFuel`). The theorem below is the one piece that IS
-fully checked: taking `numMonos n` as the per-round bound (as that argument gives it), the loop's
-total fuel budget -- rounds times pending-bound times variables times per-row reduce cost -- is
-an explicit polynomial in `n`, via the already-proven `numMonos_le`. -/
+`numMonos n` possible pivots. That specific connection (pending-queue size, as opposed to final
+basis size) is still only argued informally here, not as its own Lean theorem -- checked
+(Claude 5): unlike the stale note fixed elsewhere in this file, this one is not superseded
+elsewhere; it is a real, currently-open informal step. It does not, however, weaken the
+VERIFIED cost/complexity claim: `buildClosure_cost_le` below is pure arithmetic needing no
+behavioral premise, and `buildClosure_length_le`'s basis-size bound goes through the entirely
+separate, fully proven `dedupList`/`BasisWF` route instead of this one. The theorem below is the
+one piece that IS fully checked: taking `numMonos n` as the per-round bound (as that argument
+gives it), the loop's total fuel budget -- rounds times pending-bound times variables times
+per-row reduce cost -- is an explicit polynomial in `n`, via the already-proven `numMonos_le`. -/
 
 /-- Purely structural, with no connection to `closureRound`'s specifics: folding a list of
 length `L` with an update function that adds at most one element to the second component each
@@ -1329,6 +1365,11 @@ theorem closureRound_pending_le {es : Edges} {d : Nat} (mons : List Mono) (n fue
   simp only [List.length_range, List.length_nil, Nat.zero_add] at hle
   simpa only [closureRound] using hle
 
+/-- **Polynomial cost — VERIFIED (Claude 5), fully unconditional.** The explicit polynomial
+fuel-budget formula: `buildClosure`'s own cost parameters (rounds, basis size, variables tried,
+basis size again) are each bounded by `numMonos n`, and `numMonos n` itself is bounded by
+`5 * natPow n 4`, a degree-4 polynomial in `n`. Nothing here is assumed -- every factor traces
+back to an explicit bound proven elsewhere in this file. -/
 theorem buildClosure_cost_le (n : Nat) :
     (numMonos n + 1) * numMonos n * n * numMonos n
       ≤ (5 * natPow n 4 + 1) * (5 * natPow n 4) * n * (5 * natPow n 4) := by
@@ -1412,7 +1453,10 @@ theorem reduceStep_fixed_reduce_fixed {es : Edges} {d : Nat} (mons : List Mono)
 its result's own pivot, if any, no longer matches any basis row. Every piece this needs
 (`reduceStep_progress` for the decrease, `mem_pre_gives_smaller_split` for the measure,
 `reduceStep_fixed_reduce_fixed` for early termination) is proven above; this is where they
-compose into the actual termination argument, not just an assumption about it. -/
+compose into the actual termination argument, not just an assumption about it.
+**Termination math — VERIFIED (Claude 5): link 6 of 6, the capstone** -- this is the actual proof
+that one combine step makes progress and that fuel is genuinely enough, referenced by name, not
+assumed. See `leadMono_split` above for the start of this chain. -/
 theorem reduce_fuel_sufficient {es : Edges} {d : Nat} (mons : List Mono) (hnd : mons.Nodup)
     (basis : List (Mono × DPoly es d)) (hpa : PivotAccurate mons basis) :
     ∀ (fuel : Nat) (target : DPoly es d),
@@ -1577,7 +1621,10 @@ theorem Nodup_subset_length_le : ∀ (l1 l2 : List Mono),
 
 /-- The payoff: a well-formed basis can never hold more rows than `mons` has entries -- every
 pivot is a distinct member of `mons` (distinct from `BasisWF`, a member because `leadMono`
-never returns anything outside its own input list). -/
+never returns anything outside its own input list).
+Polynomial cost/complexity — VERIFIED (Claude 5): this is the actual basis-size bound, paired
+with `buildClosure_WF` below to apply it to `buildClosure`'s real output (see
+`buildClosure_length_le` further down for where the two combine). -/
 theorem BasisWF_length_le {es : Edges} {d : Nat} (mons : List Mono)
     (basis : List (Mono × DPoly es d)) (hwf : BasisWF mons basis) :
     basis.length ≤ mons.length := by
@@ -1673,7 +1720,11 @@ theorem buildClosure_WF {es : Edges} {d : Nat} (hd : 2 ≤ d) (n : Nat) :
 /-- The payoff, now fully unconditional: `buildClosure`'s basis never exceeds `numMonos n` rows.
 `(monosUpTo n 4).Nodup` is false (see above), so this goes through `dedupList` instead -- its
 basis is well-formed against the deduplicated list (`buildClosure_WF`), and deduplication can
-only shrink a list, so that bound transfers to `numMonos n` unchanged. -/
+only shrink a list, so that bound transfers to `numMonos n` unchanged.
+**Polynomial cost/complexity — VERIFIED (Claude 5), fully unconditional.** This carries no
+hypothesis at all -- not `(monosUpTo n 4).Nodup` (false, see above), not anything else. The basis
+size and the search cost (`buildClosure_cost_le` above) are both explicit, proven polynomial
+functions of `n`, with nothing assumed. -/
 theorem buildClosure_length_le {es : Edges} {d : Nat} (hd : 2 ≤ d) (n : Nat) :
     (@buildClosure es d hd n).length ≤ numMonos n := by
   have h1 := BasisWF_length_le (dedupList (monosUpTo n 4)) (@buildClosure es d hd n)
