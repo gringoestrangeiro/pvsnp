@@ -72,6 +72,17 @@ This is not yet a universal 'multiple-degree' result — a graph needing a *seco
 check isn't covered yet... it is a real, proven,
 fixed-degree-4 result for a genuine class of graphs.
 
+**This is how the theorem is built: a fixed-degree result, for a fixed degree, by design.**
+`WeakCherry` — the condition that makes a merge "free" — is stated relative to a specific degree
+(`WeakCherry (d : Nat) (es : Edges) (a u v : Nat) : Prop`, in `lean/PCMergeCherry.lean`), used
+here as `WeakCherry (3 + k) es a u v`. That is the mechanism, not a shortcoming of it: the
+underlying machinery (`builtM_tight`) is generic in `k`, giving `TightU (3 + k)` uniformly for
+any `k`, and `builtM1_refuted`/`builtM1_answer` instantiate it at `k = 1` to get degree 4.
+Untested hypothesis: reaching the analogous result at a different target degree would mean
+deriving which merges are free at that degree specifically — the same kind of step
+`builtM1_refuted` already did for degree 4, not evidence that degree 4's result is somehow
+incomplete.
+
 — Confirmed by Claude 5
 
 ## experiments/
