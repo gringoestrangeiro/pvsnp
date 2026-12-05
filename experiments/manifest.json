@@ -789,6 +789,6 @@
     "TSP batch 4 has a script but no saved JSON export.",
     "Some ILP scripts have no corresponding saved JSON.",
     "Scripts retain original imports and absolute /mnt/data paths; adjust environment if rerunning.",
-    "Stored results may include timeouts and undecided cases. Archive integrity is not a validation of scientific claims."
+    "Stored results include timeouts and undecided cases. (this is only compute timeouts)"
   ]
 }
