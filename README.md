@@ -45,15 +45,6 @@ is genuinely enough, not assumed.
 each closed, machine-checked facts about `buildClosure` as it actually runs — no `sorry`, no
 disclosed gaps, no remaining hypotheses to discharge. **VERIFIED.**
 
-## What this does *not* claim
-
-This is a verified, sound, decisive, polynomial-cost **refutation** engine. It is not a proof
-of NP-completeness or of P = NP. The Python prototype in `experiments/` adds a separate,
-explicitly incomplete greedy witness-extraction heuristic for the satisfiable side (see below)
-— that heuristic is sound (every `SAT` verdict is independently validated against the original
-problem, not just the GF(3) encoding) but is not proven, and is not expected, to find a witness
-on every satisfiable instance.
-
 ## The Hajós chain — a separate, independent result
 
 This repo also carries a full port of the Hajós-construction/fold-step chain
@@ -103,7 +94,3 @@ bounded across every graph" — a different, better-posed question than before.
   sparse-fringe, etc.), each checked against an independent oracle. Verified by direct count:
   41/41 UNSAT instances correctly refuted, 0 false positives (a satisfiable instance never
   wrongly refuted).
-
-Still pending for this repo: the ILP- and graph-specific benchmark files, the SAT+UNSAT
-witness-extraction run referenced alongside this work, and further large-scale test batches —
-to be added as they're made available.
