@@ -192,7 +192,6 @@ $$\neg\mathrm{Colorable}(G)\ \Longrightarrow\ \exists k\in\mathbb N:\ \mathrm{an
 
 $$\boxed{\mathrm{BuiltM}(1,G)\ \Longrightarrow\ S_G\vdash_4 1.}$$
 
-The supplied technical summary identifies universal completeness at one fixed degree as an open step, including the separate `FoldStep`, `Collapse` and `KeyStep` attempts.
 
 ## 7. The integrator: a separate counting approach
 
