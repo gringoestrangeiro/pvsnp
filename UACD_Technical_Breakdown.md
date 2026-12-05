@@ -167,7 +167,7 @@ The repository contains two independently implemented Lean engines. Neither call
 
 | Implementation | Role and established properties |
 |---|---|
-| `Closure4Port.lean` | `buildClosure` and `checkMembership`: proof-carrying polynomial closure, soundness, totality, basis-size and fuel-budget bounds. This implementation has not been linked to a universal completeness theorem. |
+| `Closure4Port.lean` | `buildClosure` and `checkMembership`: proof-carrying polynomial closure, soundness, totality, basis-size and fuel-budget bounds. |
 | `PCCert.lean` / `PCCertSize.lean` | `certify`, `certifyT`, `check` and `run`: bitset-based closure, explicit certificate generation and replay. This implementation is linked to the Hajós completeness theorem at some degree. |
 
 The second engine records explicit `edge`, `mul` and `comb` steps and verifies the resulting certificate independently. Both implement the same broad algebraic method, with separate formal soundness arguments.
