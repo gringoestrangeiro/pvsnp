@@ -1,0 +1,4786 @@
+[
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 890,
+    "multiplications": 2750,
+    "seconds": 0.013509837999663432
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        8,
+        10
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 50,
+    "multiplications": 0,
+    "seconds": 0.00844633899987457
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 338,
+    "multiplications": 376,
+    "seconds": 0.011660965999908512
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        8,
+        9,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 220,
+    "multiplications": 172,
+    "seconds": 0.015195603999927698
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2847,
+    "multiplications": 9282,
+    "seconds": 0.10113399400006529
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        8,
+        10
+      ],
+      [
+        0,
+        9,
+        10
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        7,
+        8,
+        10
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 51,
+    "multiplications": 0,
+    "seconds": 0.0061802249997526815
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 229,
+    "multiplications": 207,
+    "seconds": 0.00815873500005182
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        1,
+        10,
+        11
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        7,
+        9,
+        11
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 273,
+    "multiplications": 273,
+    "seconds": 0.01097621100007018
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2197,
+    "multiplications": 7098,
+    "seconds": 0.03388518700012355
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        9,
+        10
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        1,
+        10,
+        11
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        7,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 390,
+    "multiplications": 394,
+    "seconds": 0.02465587599999708
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 212,
+    "multiplications": 219,
+    "seconds": 0.007295500000054744
+  },
+  {
+    "family": "cyclic intervals",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        0,
+        9,
+        10
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 167,
+    "multiplications": 132,
+    "seconds": 0.008035548999941966
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 246,
+    "multiplications": 326,
+    "seconds": 0.006234958999812079
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        6,
+        9
+      ],
+      [
+        0,
+        6,
+        10
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        6,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 301,
+    "multiplications": 375,
+    "seconds": 0.008507812000061676
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1663,
+    "multiplications": 5304,
+    "seconds": 0.023845812000217848
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        8,
+        9
+      ],
+      [
+        0,
+        8,
+        10
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        6,
+        8,
+        9
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        6,
+        10,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 362,
+    "multiplications": 391,
+    "seconds": 0.015096975000233215
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 552,
+    "multiplications": 720,
+    "seconds": 0.02017544699992868
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        6,
+        7,
+        11
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        8,
+        10,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 890,
+    "multiplications": 2750,
+    "seconds": 0.012498000000050524
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1232,
+    "multiplications": 3872,
+    "seconds": 0.016322366000167676
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        8,
+        11
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        7,
+        9,
+        10
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 390,
+    "multiplications": 519,
+    "seconds": 0.011988930999905278
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 445,
+    "multiplications": 551,
+    "seconds": 0.018340224999974453
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        6,
+        11
+      ],
+      [
+        0,
+        9,
+        11
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        6,
+        8,
+        9
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        6,
+        9,
+        10
+      ],
+      [
+        7,
+        8,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 85,
+    "multiplications": 0,
+    "seconds": 0.02147723399957613
+  },
+  {
+    "family": "two-block separator",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 51,
+    "multiplications": 0,
+    "seconds": 0.005498946999978216
+  },
+  {
+    "family": "two-block separator",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        6,
+        9
+      ],
+      [
+        0,
+        7,
+        10
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        7,
+        8,
+        11
+      ],
+      [
+        8,
+        9,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 55,
+    "multiplications": 0,
+    "seconds": 0.007511147000059282
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 166,
+    "multiplications": 456,
+    "seconds": 0.002196378000007826
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        9
+      ],
+      [
+        1,
+        7,
+        9
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        7,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 273,
+    "multiplications": 784,
+    "seconds": 0.0033859139998639876
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 167,
+    "multiplications": 462,
+    "seconds": 0.001893480000035197
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        1,
+        2,
+        10
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        8,
+        9
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        7,
+        10
+      ],
+      [
+        7,
+        8,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 421,
+    "multiplications": 1240,
+    "seconds": 0.005320037000274169
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 95,
+    "multiplications": 250,
+    "seconds": 0.0010579479999250907
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        5,
+        10
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 422,
+    "multiplications": 1248,
+    "seconds": 0.005479566000303748
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 166,
+    "multiplications": 456,
+    "seconds": 0.0019834059999084275
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        6,
+        11
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        10
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 273,
+    "multiplications": 784,
+    "seconds": 0.0032998339997902804
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 167,
+    "multiplications": 462,
+    "seconds": 0.0019413029999668652
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        4,
+        8,
+        10
+      ],
+      [
+        7,
+        8,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 421,
+    "multiplications": 1240,
+    "seconds": 0.005386837000060041
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 49,
+    "multiplications": 120,
+    "seconds": 0.0005303709999679995
+  },
+  {
+    "family": "degree-two incidence",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        9,
+        11
+      ],
+      [
+        3,
+        8,
+        11
+      ],
+      [
+        5,
+        7,
+        10
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 422,
+    "multiplications": 1248,
+    "seconds": 0.005310181999902852
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 890,
+    "multiplications": 2750,
+    "seconds": 0.011743478999960644
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        3,
+        11
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        10
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        6,
+        8,
+        9
+      ],
+      [
+        6,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1232,
+    "multiplications": 3872,
+    "seconds": 0.018051168999591027
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1661,
+    "multiplications": 5280,
+    "seconds": 0.023578277000069647
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        11
+      ],
+      [
+        3,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        8,
+        9
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        6,
+        8,
+        9
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2197,
+    "multiplications": 7098,
+    "seconds": 0.03308059199980562
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2845,
+    "multiplications": 9254,
+    "seconds": 0.04547087799983274
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        2,
+        3,
+        9
+      ],
+      [
+        2,
+        3,
+        11
+      ],
+      [
+        3,
+        10,
+        11
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        4,
+        5,
+        10
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 167,
+    "multiplications": 150,
+    "seconds": 0.005864019000000553
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 59,
+    "multiplications": 0,
+    "seconds": 0.007876657999986492
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        10,
+        11
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 191,
+    "multiplications": 147,
+    "seconds": 0.01131318999978248
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2195,
+    "multiplications": 7072,
+    "seconds": 0.03257165300010456
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        3,
+        11
+      ],
+      [
+        2,
+        8,
+        9
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        4,
+        5,
+        10
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        7,
+        10,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2848,
+    "multiplications": 9296,
+    "seconds": 0.048524902000281145
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 890,
+    "multiplications": 2750,
+    "seconds": 0.012108009999792557
+  },
+  {
+    "family": "pair-cluster gadgets",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        8,
+        9
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        5,
+        10,
+        11
+      ],
+      [
+        6,
+        8,
+        9
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1231,
+    "multiplications": 3861,
+    "seconds": 0.01731217100041249
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 51,
+    "multiplications": 0,
+    "seconds": 0.006066585000098712
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        0,
+        5,
+        9
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        2,
+        9,
+        10
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        5,
+        8,
+        11
+      ],
+      [
+        6,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 56,
+    "multiplications": 0,
+    "seconds": 0.007908858000064356
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 293,
+    "multiplications": 284,
+    "seconds": 0.011554673999853549
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        9,
+        11
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        11
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        9,
+        10
+      ],
+      [
+        4,
+        9,
+        11
+      ],
+      [
+        5,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 69,
+    "multiplications": 0,
+    "seconds": 0.014469689000179642
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 90,
+    "multiplications": 0,
+    "seconds": 0.019567879000078392
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        1,
+        9,
+        10
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        8,
+        11
+      ],
+      [
+        3,
+        7,
+        10
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 890,
+    "multiplications": 2750,
+    "seconds": 0.012245077999978093
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1232,
+    "multiplications": 3872,
+    "seconds": 0.01647077999996327
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        0,
+        5,
+        11
+      ],
+      [
+        1,
+        6,
+        10
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        8,
+        9
+      ],
+      [
+        4,
+        6,
+        11
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        10,
+        11
+      ],
+      [
+        6,
+        7,
+        9
+      ],
+      [
+        7,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 60,
+    "multiplications": 0,
+    "seconds": 0.010882058999868605
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        7
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 2195,
+    "multiplications": 7072,
+    "seconds": 0.03204348500003107
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        1,
+        6,
+        9
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        5,
+        8,
+        11
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        6,
+        8,
+        11
+      ],
+      [
+        7,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 83,
+    "multiplications": 0,
+    "seconds": 0.01950536499998634
+  },
+  {
+    "family": "modular label sums",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 59,
+    "multiplications": 0,
+    "seconds": 0.0058614339995983755
+  },
+  {
+    "family": "modular label sums",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        9
+      ],
+      [
+        1,
+        4,
+        9
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        7,
+        11
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        7,
+        9
+      ],
+      [
+        4,
+        8,
+        11
+      ],
+      [
+        5,
+        7,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 57,
+    "multiplications": 0,
+    "seconds": 0.007615523999902507
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        3,
+        4,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 148,
+    "multiplications": 107,
+    "seconds": 0.006081447000269691
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        3,
+        8,
+        10
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        10
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 58,
+    "multiplications": 0,
+    "seconds": 0.00941041599980963
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 410,
+    "multiplications": 591,
+    "seconds": 0.011980417000359012
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        6,
+        10
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        11
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        4,
+        6,
+        10
+      ],
+      [
+        4,
+        7,
+        11
+      ],
+      [
+        5,
+        7,
+        9
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 274,
+    "multiplications": 223,
+    "seconds": 0.014634827999998379
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        6
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 97,
+    "multiplications": 0,
+    "seconds": 0.02086026100005256
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        11
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        5,
+        7,
+        10
+      ],
+      [
+        7,
+        8,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 47,
+    "multiplications": 0,
+    "seconds": 0.0074672300002021075
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 67,
+    "multiplications": 0,
+    "seconds": 0.0076058999998167565
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        9
+      ],
+      [
+        6,
+        8,
+        11
+      ]
+    ],
+    "truth": "SAT",
+    "verdict": "UNDECIDED",
+    "queue_empty": true,
+    "rank": 1663,
+    "multiplications": 5304,
+    "seconds": 0.02464671100005944
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        3,
+        4,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 528,
+    "multiplications": 719,
+    "seconds": 0.01603532199987967
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        7,
+        10
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        9
+      ],
+      [
+        3,
+        4,
+        11
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        6,
+        7,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 290,
+    "multiplications": 230,
+    "seconds": 0.018689383000037196
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 56,
+    "multiplications": 0,
+    "seconds": 0.005742843999996694
+  },
+  {
+    "family": "dense core sparse fringe",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        0,
+        6,
+        10
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        7,
+        10
+      ],
+      [
+        1,
+        8,
+        11
+      ],
+      [
+        3,
+        7,
+        10
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        10
+      ],
+      [
+        5,
+        8,
+        10
+      ],
+      [
+        7,
+        8,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 58,
+    "multiplications": 0,
+    "seconds": 0.008032293999804097
+  }
+]
