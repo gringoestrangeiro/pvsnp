@@ -85,15 +85,15 @@ The recursive formulation used in the fold-bridge experiments isolates the recov
 
 **Initial quadratic space:**
 
-$$V_2^{(0)}=\operatorname{span}_{\mathbb F_3}\{E_g:g\in S\}.$$
+$$V_2^{(0)}=\mathrm{span}_{\mathbb F_3}\{E_g:g\in S\}.$$
 
 **Generate cubic relations:**
 
-$$O_3^{(k)}=\operatorname{span}_{\mathbb F_3}\{y_vQ:Q\in V_2^{(k)},\ v\in V\}.$$
+$$O_3^{(k)}=\mathrm{span}_{\mathbb F_3}\{y_vQ:Q\in V_2^{(k)},\ v\in V\}.$$
 
 **Generate quartic relations:**
 
-$$V_4^{(k)}=V_2^{(k)}+\operatorname{span}_{\mathbb F_3}\{y_vR:R\in O_3^{(k)},\ v\in V\}.$$
+$$V_4^{(k)}=V_2^{(k)}+\mathrm{span}_{\mathbb F_3}\{y_vR:R\in O_3^{(k)},\ v\in V\}.$$
 
 **Contract back to quadratic consequences:**
 
@@ -109,7 +109,7 @@ Since the ambient quadratic space has finite dimension, the chain stabilises aft
 
 #### Fold-bridge product obligations
 
-For the fold configuration, write $A=\operatorname{Lin}(x,y_1)$, $B=\operatorname{Lin}(x,y_2)$ and $L=\operatorname{Lin}(u,v)$ for a retained edge $(u,v)$. Here the variables in each linear expression denote the corresponding vertex colours. The target is
+For the fold configuration, write $A=\mathrm{Lin}(x,y_1)$, $B=\mathrm{Lin}(x,y_2)$ and $L=\mathrm{Lin}(u,v)$ for a retained edge $(u,v)$. Here the variables in each linear expression denote the corresponding vertex colours. The target is
 
 $$\boxed{AL,\ BL\in V_2^{(*)}}$$
 
@@ -176,7 +176,7 @@ The second engine records explicit `edge`, `mul` and `comb` steps and verifies t
 
 `PCHajosThm.hajos_rec` formalises a recursive construction of non-3-colourable graphs from $K_4$. The fold argument establishes the degree transition
 
-$$\operatorname{TightU}(d,G_1)\land\operatorname{TightU}(d,G_2)\ \Longrightarrow\ \operatorname{TightU}(d+1,G).$$
+$$\mathrm{TightU}(d,G_1)\land\mathrm{TightU}(d,G_2)\ \Longrightarrow\ \mathrm{TightU}(d+1,G).$$
 
 Starting at degree three, a construction of fold depth $k$ gives a refutation degree upper bound
 
@@ -186,11 +186,11 @@ This is a sufficient bound.
 
 For valid loop-free graphs, `PCHajosThm.refuted_some_degree` establishes
 
-$$\neg\operatorname{Colorable}(G)\ \Longrightarrow\ \exists k\in\mathbb N:\ \operatorname{answerT}(G,3+k)=\mathrm{true}.$$
+$$\neg\mathrm{Colorable}(G)\ \Longrightarrow\ \exists k\in\mathbb N:\ \mathrm{answerT}(G,3+k)=\mathrm{true}.$$
 
 `PCHajosBudget` refines this argument: joins and certain merges preserve the degree, while an entire consecutive costly merge episode can be absorbed within a single additional degree. `builtM1_refuted` establishes degree-four refutation for the class `BuiltM 1`:
 
-$$\boxed{\operatorname{BuiltM}(1,G)\ \Longrightarrow\ S_G\vdash_4 1.}$$
+$$\boxed{\mathrm{BuiltM}(1,G)\ \Longrightarrow\ S_G\vdash_4 1.}$$
 
 The supplied technical summary identifies universal completeness at one fixed degree as an open step, including the separate `FoldStep`, `Collapse` and `KeyStep` attempts.
 
